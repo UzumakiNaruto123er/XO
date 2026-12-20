@@ -34,16 +34,16 @@ Suggested commit:
 **Responsibility:** Player input and game rules  
 **Section in `XO.c`:** `SECTION 2 - PLAYER INPUT AND GAME RULES`
 
-- [ ] Implement `getPlayerMove()` to read a row and column.
-- [ ] Accept only row and column values from 1 to 3.
-- [ ] Reject letters or other invalid input without crashing.
-- [ ] Reject a cell that is already occupied.
-- [ ] Place the current player's symbol in the selected cell.
-- [ ] Implement `checkWinner()` for all three rows.
-- [ ] Implement `checkWinner()` for all three columns.
-- [ ] Implement `checkWinner()` for both diagonals.
-- [ ] Test invalid coordinates, occupied cells, and all winning directions.
-- [ ] Commit and push your completed work.
+- [x] Implement `getPlayerMove()` to read a row and column.
+- [x] Accept only row and column values from 1 to 3.
+- [x] Reject letters or other invalid input without crashing.
+- [x] Reject a cell that is already occupied.
+- [x] Place the current player's symbol in the selected cell.
+- [x] Implement `checkWinner()` for all three rows.
+- [x] Implement `checkWinner()` for all three columns.
+- [x] Implement `checkWinner()` for both diagonals.
+- [x] Test invalid coordinates, occupied cells, and all winning directions.
+- [x] Commit and push your completed work.
 
 Suggested commit:
 `git commit -m "Implement player input and win detection"`

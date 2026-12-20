@@ -120,33 +120,90 @@ int isBoardFull(char board[BOARD_SIZE][BOARD_SIZE])
 int getPlayerMove(char board[BOARD_SIZE][BOARD_SIZE], char player)
 {   int l = 0, c = 0;
 
-    printf("l=");
-    scanf("%d", &l);
-    while (l >= BOARD_SIZE || l < 0) {
-        printf("l=");
-        scanf("%d", &l);
+    while (1) {
+        printf("l (1-%d) = ", BOARD_SIZE);
+        if (scanf("%d", &l) != 1) {
+            while (getchar() != '\n') {}
+            printf("Invalid input.\n");
+            continue;
+        }
+        while (getchar() != '\n') {}
+
+        if (l < 1 || l > BOARD_SIZE) {
+            printf("Invalid row. Enter a value between 1 and %d.\n", BOARD_SIZE);
+            continue;
+        }
+        break;
     }
 
-    printf("c=");
-    scanf("%d", &c);
-    while (c >= BOARD_SIZE || c < 0) {
-        printf("c=");
-        scanf("%d", &c);
+    while (1) {
+        printf("c (1-%d) = ", BOARD_SIZE);
+        if (scanf("%d", &c) != 1) {
+            while (getchar() != '\n') {}
+            printf("Invalid input.\n");
+            continue;
+        }
+        while (getchar() != '\n') {}
+
+        if (c < 1 || c > BOARD_SIZE) {
+            printf("Invalid colun. Enter a value between 1 and %d.\n", BOARD_SIZE);
+            continue;
+        }
+        break;
     }
 
-    if (board[l][c] == '.') {
-        board[l][c] = player;
-        return 1; // coup valide
-    } else {
+    l--;
+    c--;
+
+    if (board[l][c] != ' ') {
         printf("Position already taken\n");
-        return 0; // case occupée
+        return 0;
     }
+
+    board[l][c] = player;
+    return 1;
 }
 
 int checkWinner(char board[BOARD_SIZE][BOARD_SIZE], char player)
 {char ch[4];
+    int i;
 
     // 3 lignes
+    for (i = 0; i < BOARD_SIZE; i++) {
+        if (board[i][0] == player &&
+            board[i][1] == player &&
+            board[i][2] == player) {
+            return 1;
+        }
+    }
+
+    // 3 colonnes
+    for (i = 0; i < BOARD_SIZE; i++) {
+        if (board[0][i] == player &&
+            board[1][i] == player &&
+            board[2][i] == player) {
+            return 1;
+        }
+    }
+
+    // Diagonale principale
+    if (board[0][0] == player &&
+        board[1][1] == player &&
+        board[2][2] == player) {
+        return 1;
+    }
+
+    // Diagonale secondaire
+    if (board[0][2] == player &&
+        board[1][1] == player &&
+        board[2][0] == player) {
+        return 1;
+    }
+
+    return 0;
+}
+
+    /* 3 lignes
     for (int i = 0; i < BOARD_SIZE; i++) {
         for (int j = 0; j < BOARD_SIZE; j++) {
             ch[j] = board[i][j];
@@ -190,8 +247,8 @@ int checkWinner(char board[BOARD_SIZE][BOARD_SIZE], char player)
         return 1;
     }
 
-    return 0;
-}
+    return 0;*/
+
 
 /* =====================================================================
  * SECTION 3 - GAME CONTROLLER
