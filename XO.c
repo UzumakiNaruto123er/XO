@@ -53,7 +53,16 @@ void playGame(void);
 
 void initializeBoard(char board[BOARD_SIZE][BOARD_SIZE])
 {
+    int row;
+    int col;
 
+    for (row = 0; row < BOARD_SIZE; row++)
+    {
+        for (col = 0; col < BOARD_SIZE; col++)
+        {
+            board[row][col] = ' ';
+        }
+    }
 }
 
 void displayBoard(char board[BOARD_SIZE][BOARD_SIZE])
