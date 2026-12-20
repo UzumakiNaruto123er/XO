@@ -204,10 +204,55 @@ int checkWinner(char board[BOARD_SIZE][BOARD_SIZE], char player)
 
 void playGame(void)
 {
+    char board[BOARD_SIZE][BOARD_SIZE];
+    char player = 'x';
 
+    initializeBoard(board);
+
+    while (1)
+    {
+        displayBoard(board);
+        printf("Player %c, your turn\n", (player == 'x') ? 'X' : 'O');
+
+        while (getPlayerMove(board, player) == 0)
+        {
+            if (feof(stdin))
+            {
+                printf("\nInput ended.\n");
+                return;
+            }
+            printf("Try again\n");
+        }
+
+        if (checkWinner(board, player))
+        {
+            displayBoard(board);
+            printf("Player %c wins!\n", (player == 'x') ? 'X' : 'O');
+            return;
+        }
+
+        if (isBoardFull(board))
+        {
+            displayBoard(board);
+            printf("It's a draw!\n");
+            return;
+        }
+
+        player = (player == 'x') ? 'o' : 'x';
+    }
 }
 
 int main(void)
 {
+    char again;
 
+    do
+    {
+        playGame();
+        printf("Play again? (y/n): ");
+        if (scanf(" %c", &again) != 1)
+        break;
+    } while (again == 'y' || again == 'Y');
+
+    return 0;
 }
