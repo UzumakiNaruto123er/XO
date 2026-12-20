@@ -27,6 +27,7 @@
  */
 
 #include <stdio.h>
+#include <string.h>
 
 #define BOARD_SIZE 3
 
@@ -117,12 +118,79 @@ int isBoardFull(char board[BOARD_SIZE][BOARD_SIZE])
  * ===================================================================== */
 
 int getPlayerMove(char board[BOARD_SIZE][BOARD_SIZE], char player)
-{
+{   int l = 0, c = 0;
+
+    printf("l=");
+    scanf("%d", &l);
+    while (l >= BOARD_SIZE || l < 0) {
+        printf("l=");
+        scanf("%d", &l);
+    }
+
+    printf("c=");
+    scanf("%d", &c);
+    while (c >= BOARD_SIZE || c < 0) {
+        printf("c=");
+        scanf("%d", &c);
+    }
+
+    if (board[l][c] == '.') {
+        board[l][c] = player;
+        return 1; // coup valide
+    } else {
+        printf("Position already taken\n");
+        return 0; // case occupée
+    }
 }
 
 int checkWinner(char board[BOARD_SIZE][BOARD_SIZE], char player)
-{
+{char ch[4];
 
+    // 3 lignes
+    for (int i = 0; i < BOARD_SIZE; i++) {
+        for (int j = 0; j < BOARD_SIZE; j++) {
+            ch[j] = board[i][j];
+        }
+        ch[BOARD_SIZE] = '\0';
+        if ((player == 'x' && strcmp(ch, "xxx") == 0) ||
+            (player == 'o' && strcmp(ch, "ooo") == 0)) {
+            return 1;
+        }
+    }
+
+    // 3 colonnes
+    for (int j = 0; j < BOARD_SIZE; j++) {
+        for (int i = 0; i < BOARD_SIZE; i++) {
+            ch[i] = board[i][j];
+        }
+        ch[BOARD_SIZE] = '\0';
+        if ((player == 'x' && strcmp(ch, "xxx") == 0) ||
+            (player == 'o' && strcmp(ch, "ooo") == 0)) {
+            return 1;
+        }
+    }
+
+    // Diagonale principale
+    for (int i = 0; i < BOARD_SIZE; i++) {
+        ch[i] = board[i][i];
+    }
+    ch[BOARD_SIZE] = '\0';
+    if ((player == 'x' && strcmp(ch, "xxx") == 0) ||
+        (player == 'o' && strcmp(ch, "ooo") == 0)) {
+        return 1;
+    }
+
+    // Diagonale secondaire
+    for (int i = 0; i < BOARD_SIZE; i++) {
+        ch[i] = board[i][BOARD_SIZE - 1 - i];
+    }
+    ch[BOARD_SIZE] = '\0';
+    if ((player == 'x' && strcmp(ch, "xxx") == 0) ||
+        (player == 'o' && strcmp(ch, "ooo") == 0)) {
+        return 1;
+    }
+
+    return 0;
 }
 
 /* =====================================================================
