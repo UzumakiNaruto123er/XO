@@ -55,15 +55,15 @@ Suggested commit:
 **Responsibility:** Game controller  
 **Section in `XO.c`:** `SECTION 3 - GAME CONTROLLER`
 
-- [ ] Implement `playGame()` to start a game and initialize the board.
-- [ ] Display the board before each move.
-- [ ] Start with player X.
-- [ ] Alternate between X and O after every valid move.
-- [ ] Stop the game and announce the winner when `checkWinner()` returns `1`.
-- [ ] Stop the game and announce a draw when `isBoardFull()` returns `1`.
-- [ ] Handle the case where input ends.
-- [ ] Implement `main()` and the play-again option.
-- [ ] Test a complete game, a win, a draw, and replay.
+- [x] Implement `playGame()` to start a game and initialize the board.
+- [x] Display the board before each move.
+- [x] Start with player X.
+- [x] Alternate between X and O after every valid move.
+- [x] Stop the game and announce the winner when `checkWinner()` returns `1`.
+- [x] Stop the game and announce a draw when `isBoardFull()` returns `1`.
+- [x] Handle the case where input ends.
+- [x] Implement `main()` and the play-again option.
+- [x] Test a complete game, a win, a draw, and replay.
 - [ ] Commit and push your completed work.
 
 Suggested commit:
