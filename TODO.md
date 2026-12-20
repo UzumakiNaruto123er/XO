@@ -64,7 +64,7 @@ Suggested commit:
 - [x] Handle the case where input ends.
 - [x] Implement `main()` and the play-again option.
 - [x] Test a complete game, a win, a draw, and replay.
-- [ ] Commit and push your completed work.
+- [x] Commit and push your completed work.
 
 Suggested commit:
 `git commit -m "Implement game flow and replay"`
