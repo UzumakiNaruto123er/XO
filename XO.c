@@ -67,7 +67,25 @@ void initializeBoard(char board[BOARD_SIZE][BOARD_SIZE])
 
 void displayBoard(char board[BOARD_SIZE][BOARD_SIZE])
 {
+    int row;
+    int col;
 
+    printf("\n       1   2   3\n");
+
+    for (row = 0; row < BOARD_SIZE; row++)
+    {
+        printf("     +---+---+---+\n");
+        printf("  %d  |", row + 1);
+
+        for (col = 0; col < BOARD_SIZE; col++)
+        {
+            printf(" %c |", board[row][col]);
+        }
+
+        printf("\n");
+    }
+
+    printf("     +---+---+---+\n\n");
 }
 
 int isBoardFull(char board[BOARD_SIZE][BOARD_SIZE])
