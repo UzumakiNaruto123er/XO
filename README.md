@@ -38,14 +38,14 @@ Each member is responsible for a specific section of `XO.c`.
 | Member | Name | Responsibility | Functions |
 |---|---|---|---|
 | 1 | Mohamed Amin Guesmi | Board management | `initializeBoard()`, `displayBoard()`, `isBoardFull()` |
-| 2 | Yassin Romdhani | Player input and game rules | `getPlayerMove()`, `checkWinner()` |
+| 2 | Mohamed Mohamed Yassin Romdhani | Player input and game rules | `getPlayerMove()`, `checkWinner()` |
 | 3 | Montassar Lahmer | Game controller | `playGame()`, `main()` |
 
 ### Member 1 — Mohamed Amin Guesmi
 
 Responsible for creating, initializing, displaying, and checking the board.
 
-### Member 2 — Yassin Romdhani
+### Member 2 — Mohamed Yassin Romdhani
 
 Responsible for reading player moves, validating input, placing symbols, and detecting winning combinations.
 
@@ -105,7 +105,7 @@ Suggested branches:
 | Member | Branch |
 |---|---|
 | Mohamed Amin Guesmi | `feature/mohamed-board` |
-| Yassin Romdhani | `feature/yassin-input-rules` |
+| Mohamed Yassin Romdhani | `feature/yassin-input-rules` |
 | Montassar Lahmer | `feature/montassar-game-flow` |
 
 Basic workflow:

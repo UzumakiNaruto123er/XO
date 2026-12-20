@@ -29,7 +29,7 @@ Suggested commit:
 
 ---
 
-## Member 2 — Yassin Romdhani
+## Member 2 — Mohamed Yassin Romdhani
 
 **Responsibility:** Player input and game rules  
 **Section in `XO.c`:** `SECTION 2 - PLAYER INPUT AND GAME RULES`

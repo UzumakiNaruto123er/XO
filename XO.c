@@ -8,7 +8,7 @@
  *   Section 1: Board management
  *   Functions: initializeBoard(), displayBoard(), isBoardFull()
  *
- * MEMBER 2 - Yassin Romdhani
+ * MEMBER 2 - Mohamed Yassin Romdhani
  *   Section 2: Player input and game rules
  *   Functions: getPlayerMove(), checkWinner()
  *
@@ -109,7 +109,7 @@ int isBoardFull(char board[BOARD_SIZE][BOARD_SIZE])
 
 /* =====================================================================
  * SECTION 2 - PLAYER INPUT AND GAME RULES
- * Responsible member: Yassin Romdhani
+ * Responsible member: Mohamed Yassin Romdhani
  *
  * Keep this section for:
  *   1. getPlayerMove()
