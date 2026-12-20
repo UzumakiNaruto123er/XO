@@ -1,0 +1,104 @@
+/*
+ * XO Game (Tic-Tac-Toe) in C
+ * Team project: learning C and Git collaboration
+ *
+ * TEAM RESPONSIBILITIES
+ * --------------------------------------------------------------------
+ * MEMBER 1 - Mohamed Amin Guesmi
+ *   Section 1: Board management
+ *   Functions: initializeBoard(), displayBoard(), isBoardFull()
+ *
+ * MEMBER 2 - Yassin Romdhani
+ *   Section 2: Player input and game rules
+ *   Functions: getPlayerMove(), checkWinner()
+ *
+ * MEMBER 3 - Montassar Lahmer
+ *   Section 3: Game controller
+ *   Functions: playGame(), main()
+ *
+ * Compile:
+ *   gcc -std=c11 -Wall -Wextra -pedantic XO.c -o XO
+ *
+ * Run on Windows PowerShell:
+ *   .\XO.exe
+ *
+ * Run on Linux/macOS:
+ *   ./XO
+ */
+
+#include <stdio.h>
+
+#define BOARD_SIZE 3
+
+/* ======================== SHARED DECLARATIONS ======================== */
+
+void initializeBoard(char board[BOARD_SIZE][BOARD_SIZE]);
+void displayBoard(char board[BOARD_SIZE][BOARD_SIZE]);
+int isBoardFull(char board[BOARD_SIZE][BOARD_SIZE]);
+
+int getPlayerMove(char board[BOARD_SIZE][BOARD_SIZE], char player);
+int checkWinner(char board[BOARD_SIZE][BOARD_SIZE], char player);
+
+void playGame(void);
+
+/* =====================================================================
+ * SECTION 1 - BOARD MANAGEMENT
+ * Responsible member: Mohamed Amin Guesmi
+ *
+ * Keep this section for:
+ *   1. initializeBoard()
+ *   2. displayBoard()
+ *   3. isBoardFull()
+ * ===================================================================== */
+
+void initializeBoard(char board[BOARD_SIZE][BOARD_SIZE])
+{
+
+}
+
+void displayBoard(char board[BOARD_SIZE][BOARD_SIZE])
+{
+
+}
+
+int isBoardFull(char board[BOARD_SIZE][BOARD_SIZE])
+{
+
+}
+
+/* =====================================================================
+ * SECTION 2 - PLAYER INPUT AND GAME RULES
+ * Responsible member: Yassin Romdhani
+ *
+ * Keep this section for:
+ *   1. getPlayerMove()
+ *   2. checkWinner()
+ * ===================================================================== */
+
+int getPlayerMove(char board[BOARD_SIZE][BOARD_SIZE], char player)
+{
+}
+
+int checkWinner(char board[BOARD_SIZE][BOARD_SIZE], char player)
+{
+
+}
+
+/* =====================================================================
+ * SECTION 3 - GAME CONTROLLER
+ * Responsible member: Montassar Lahmer
+ *
+ * Keep this section for:
+ *   1. playGame()
+ *   2. main()
+ * ===================================================================== */
+
+void playGame(void)
+{
+
+}
+
+int main(void)
+{
+
+}
