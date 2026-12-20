@@ -17,7 +17,7 @@ Mark a task `[x]` only after you have implemented and tested it.
 - [x] Understand the 3×3 two-dimensional character array.
 - [x] Implement `initializeBoard()` to make all nine cells empty.
 - [x] Implement `displayBoard()` to print the board with row and column numbers.
-- [ ] Implement `isBoardFull()` to return `1` when there are no empty cells and `0` otherwise.
+- [x] Implement `isBoardFull()` to return `1` when there are no empty cells and `0` otherwise.
 - [ ] Test that a new board is empty.
 - [ ] Test that the board displays X and O in the correct positions.
 - [ ] Test that `isBoardFull()` returns `0` for a board with an empty cell.
