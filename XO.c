@@ -134,7 +134,7 @@ int getPlayerMove(char board[BOARD_SIZE][BOARD_SIZE], char player)
         scanf("%d", &c);
     }
 
-    if (board[l][c] == '.') {
+    if (board[l][c] == '') {
         board[l][c] = player;
         return 1; // coup valide
     } else {
