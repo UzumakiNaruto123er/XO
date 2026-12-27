@@ -77,29 +77,29 @@ Suggested commit:
 - [x] Add `XO.c`, `README.md`, `TODO.md`, and `GIT_HELPER.md`.
 - [x] All members clone the same repository.
 - [x] Each member creates and uses their own branch.
-- [ ] Each member edits only their assigned section in `XO.c`.
-- [ ] Each member commits their changes with a meaningful message.
-- [ ] Each member pushes their branch to GitHub.
-- [ ] Review each other's changes before merging.
-- [ ] Merge the three branches into `main`, one at a time.
-- [ ] Resolve any merge conflicts without deleting another member's work.
-- [ ] Compile the final integrated program.
-- [ ] Run all final tests.
-- [ ] Confirm all four project files are committed and pushed.
+- [x] Each member edits only their assigned section in `XO.c`.
+- [x] Each member commits their changes with a meaningful message.
+- [x] Each member pushes their branch to GitHub.
+- [x] Review each other's changes before merging.
+- [x] Merge the three branches into `main`, one at a time.
+- [x] Resolve any merge conflicts without deleting another member's work.
+- [x] Compile the final integrated program.
+- [x] Run all final tests.
+- [x] Confirm all four project files are committed and pushed.
 
 ## Final test checklist
 
-- [ ] Program starts and displays an empty 3×3 board.
-- [ ] Player X can make a valid move.
-- [ ] Player O can make a valid move.
-- [ ] Turns alternate correctly.
-- [ ] Text input is rejected safely.
-- [ ] Coordinates outside 1–3 are rejected.
-- [ ] Occupied cells cannot be selected again.
-- [ ] Horizontal win is detected.
-- [ ] Vertical win is detected.
-- [ ] First diagonal win is detected.
-- [ ] Second diagonal win is detected.
-- [ ] Full board with no winner is declared a draw.
-- [ ] Replay works.
-- [ ] Program compiles without warnings using the command in README.
+- [x] Program starts and displays an empty 3×3 board.
+- [x] Player X can make a valid move.
+- [x] Player O can make a valid move.
+- [x] Turns alternate correctly.
+- [x] Text input is rejected safely.
+- [x] Coordinates outside 1–3 are rejected.
+- [x] Occupied cells cannot be selected again.
+- [x] Horizontal win is detected.
+- [x] Vertical win is detected.
+- [x] First diagonal win is detected.
+- [x] Second diagonal win is detected.
+- [x] Full board with no winner is declared a draw.
+- [x] Replay works.
+- [x] Program compiles without warnings using the command in README.
